@@ -1,0 +1,54 @@
+{
+  "fromFrameworksJson": [
+    {
+      "id": "eu-ai-act",
+      "name": "EU AI Act",
+      "officialName": "Regulation (EU) 2024/1689",
+      "canonicalUrl": "https://presencis.com/regulations/eu-ai-act/",
+      "officialText": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "id": "iso-42001",
+      "name": "ISO 42001",
+      "officialName": "ISO/IEC 42001:2023 \u2014 Artificial Intelligence Management System (AIMS)",
+      "canonicalUrl": "https://presencis.com/regulations/iso-42001/",
+      "officialText": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "id": "dora",
+      "name": "DORA",
+      "officialName": "Regulation (EU) 2022/2554 \u2014 Digital Operational Resilience Act",
+      "canonicalUrl": "https://presencis.com/regulations/dora/",
+      "officialText": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "id": "nis2",
+      "name": "NIS2 Directive",
+      "officialName": "Directive (EU) 2022/2555 \u2014 Network and Information Security Directive (NIS2)",
+      "canonicalUrl": "https://presencis.com/regulations/nis2/",
+      "officialText": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "id": "gdpr",
+      "name": "GDPR",
+      "officialName": "Regulation (EU) 2016/679 \u2014 General Data Protection Regulation",
+      "canonicalUrl": "https://presencis.com/regulations/gdpr/",
+      "officialText": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "id": "hipaa",
+      "name": "HIPAA",
+      "officialName": "Health Insurance Portability and Accountability Act of 1996 \u2014 Privacy, Security, and Breach Notification Rules",
+      "canonicalUrl": "https://presencis.com/regulations/hipaa/",
+      "officialText": "https://www.hhs.gov/hipaa/index.html"
+    }
+  ],
+  "corpusOnly": {
+    "id": "uk-gdpr",
+    "name": "UK GDPR",
+    "officialName": "UK General Data Protection Regulation \u2014 retained Regulation (EU) 2016/679",
+    "officialText": "https://www.legislation.gov.uk/eur/2016/679/contents",
+    "inFrameworksJson": false,
+    "note": "Public corpus question tags use uk-gdpr. The wave1 crosswalk frameworks.json snapshot has no uk-gdpr row."
+  }
+}

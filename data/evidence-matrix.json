@@ -1,0 +1,909 @@
+{
+  "schema": "presencis-open-ai-compliance-evidence-matrix-v1",
+  "title": "Open AI Compliance Auditor Evidence Matrix",
+  "license": "Apache-2.0",
+  "rows": [
+    {
+      "control_id": "EUAIA-ART-9",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 9",
+      "obligation_title": "Keep a risk-management system for the whole life cycle of a high-risk AI system",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a documented risk-management system that identifies, estimates, and treats risk for the high-risk AI system across its life cycle?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "iso-42001",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-10",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 10",
+      "obligation_title": "Govern training, validation, and testing data for high-risk AI systems",
+      "domain": "data-governance",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Can the provider show the origin, preparation, and known gaps of the data used to train, validate, and test the high-risk AI system?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "iso-42001",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-11",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 11",
+      "obligation_title": "Draw up technical documentation before the high-risk AI system is placed on the market",
+      "domain": "technical-documentation",
+      "required_evidence_artifact": "AI-BOM",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Does the technical documentation describe the system, its purpose, and the evidence a conformity assessment needs?",
+      "cross_mapped_frameworks": [
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-12",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 12",
+      "obligation_title": "Keep automatic logs over the lifetime of the high-risk AI system",
+      "domain": "logging",
+      "required_evidence_artifact": "Signed Evidence Receipt",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Are automatic logs retained for the period the regulation requires, and can an auditor trace a logged event to the system?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-13",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 13",
+      "obligation_title": "Give deployers the information they need to interpret the high-risk AI system",
+      "domain": "transparency",
+      "required_evidence_artifact": "AI-BOM",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Do deployers receive instructions that state the intended purpose, the level of accuracy, and the circumstances that can affect performance?",
+      "cross_mapped_frameworks": [
+        "gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-14",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 14",
+      "obligation_title": "Design the high-risk AI system so a natural person can oversee it",
+      "domain": "human-oversight",
+      "required_evidence_artifact": "Human Oversight Procedure",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Can a named person understand the system, decide not to use it, and intervene or stop it?",
+      "cross_mapped_frameworks": [
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-15",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 15",
+      "obligation_title": "Reach an appropriate level of accuracy, robustness, and cybersecurity",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Is there evidence of the stated accuracy, of resilience to errors and attempts to alter use, and of cybersecurity controls?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "hipaa",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-17",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 17",
+      "obligation_title": "Operate a quality management system for high-risk AI systems",
+      "domain": "quality-management",
+      "required_evidence_artifact": "VSBOM",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Does the provider keep a quality management system covering design, testing, data, record-keeping, and post-market monitoring?",
+      "cross_mapped_frameworks": [
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-26",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 26",
+      "obligation_title": "Use high-risk AI systems according to the instructions and assign human oversight",
+      "domain": "human-oversight",
+      "required_evidence_artifact": "Human Oversight Procedure",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Has the deployer assigned oversight, followed the instructions, and monitored operation?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-27",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 27",
+      "obligation_title": "Assess the impact on fundamental rights before deploying a listed high-risk AI system",
+      "domain": "privacy",
+      "required_evidence_artifact": "DPIA Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Was a fundamental-rights impact assessment completed before deployment, and is the record available to the authority?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-49",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 49",
+      "obligation_title": "Register the high-risk AI system in the EU database before it is put into service",
+      "domain": "conformity",
+      "required_evidence_artifact": "AI-BOM",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Is the system registered in the EU database with the information Article 49 requires?",
+      "cross_mapped_frameworks": [
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-72",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 72",
+      "obligation_title": "Run a post-market monitoring system in proportion to the nature of the AI system",
+      "domain": "post-market",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a post-market monitoring plan and a record of what it collected after the system was placed on the market?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "EUAIA-ART-73",
+      "framework_id": "eu-ai-act",
+      "article_ref": "Article 73",
+      "obligation_title": "Report serious incidents to the market surveillance authority",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a log of serious incidents and evidence they were reported within the Article 73 deadline?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+    },
+    {
+      "control_id": "ISO42001-4-4",
+      "framework_id": "iso-42001",
+      "article_ref": "Clause 4.4",
+      "obligation_title": "Establish, implement, maintain, and continually improve an AI management system",
+      "domain": "quality-management",
+      "required_evidence_artifact": "VSBOM",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is the AI management system defined, in operation, and reviewed as a management system rather than a one-off document?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-5-2",
+      "framework_id": "iso-42001",
+      "article_ref": "Clause 5.2",
+      "obligation_title": "Adopt an AI policy that fits the purpose of the organisation",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there an approved AI policy, and is it available to the people who must follow it?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "nis2"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-6-1-2",
+      "framework_id": "iso-42001",
+      "article_ref": "Clause 6.1.2",
+      "obligation_title": "Assess AI risk with a defined method and keep the results",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Does the organisation keep an AI risk assessment that records the method, the risks found, and the owner of each risk?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act",
+        "nis2"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-6-1-3",
+      "framework_id": "iso-42001",
+      "article_ref": "Clause 6.1.3",
+      "obligation_title": "Select AI risk treatment and record the residual risk",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a risk-treatment record that states the chosen treatment and the residual risk that remains?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-9-1",
+      "framework_id": "iso-42001",
+      "article_ref": "Clause 9.1",
+      "obligation_title": "Monitor, measure, analyse, and evaluate the AI management system",
+      "domain": "post-market",
+      "required_evidence_artifact": "Signed Evidence Receipt",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Which measurements show the AI management system is working, and where is the record of that evaluation?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-A-7",
+      "framework_id": "iso-42001",
+      "article_ref": "Annex A.7",
+      "obligation_title": "Govern data used by AI systems",
+      "domain": "data-governance",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Can the organisation show where AI-system data came from, how it was prepared, and which quality checks were applied?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "gdpr",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "ISO42001-A-10",
+      "framework_id": "iso-42001",
+      "article_ref": "Annex A.10",
+      "obligation_title": "Manage third-party and customer relationships that affect AI systems",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a register of third parties and customers whose role affects the AI system, with the responsibilities of each?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://www.iso.org/standard/81230.html"
+    },
+    {
+      "control_id": "DORA-ART-6",
+      "framework_id": "dora",
+      "article_ref": "Article 6",
+      "obligation_title": "Keep an ICT risk-management framework that is sound, documented, and reviewed",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Does the financial entity keep a documented ICT risk-management framework and review it?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "iso-42001",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-8",
+      "framework_id": "dora",
+      "article_ref": "Article 8",
+      "obligation_title": "Identify ICT-supported functions, information assets, and dependencies",
+      "domain": "technical-documentation",
+      "required_evidence_artifact": "VSBOM",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there an inventory of ICT assets and dependencies that support critical or important functions?",
+      "cross_mapped_frameworks": [
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-9",
+      "framework_id": "dora",
+      "article_ref": "Article 9",
+      "obligation_title": "Protect ICT systems with prevention controls, including encryption where appropriate",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Which prevention controls protect ICT systems, and is the cryptography in use recorded?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "hipaa",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-10",
+      "framework_id": "dora",
+      "article_ref": "Article 10",
+      "obligation_title": "Detect anomalous activities with mechanisms that are promptly activated",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "What detects anomalous ICT activity, and where are the detection events recorded?",
+      "cross_mapped_frameworks": [
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-11",
+      "framework_id": "dora",
+      "article_ref": "Article 11",
+      "obligation_title": "Respond to and recover from ICT-related incidents with documented plans",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Are ICT incident response and recovery plans documented, and is there a record of the last time they were used or tested?",
+      "cross_mapped_frameworks": [
+        "hipaa",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-17",
+      "framework_id": "dora",
+      "article_ref": "Article 17",
+      "obligation_title": "Define an ICT-related incident management process",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is the ICT incident management process written down, including roles, severity, and evidence retained for each incident?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-18",
+      "framework_id": "dora",
+      "article_ref": "Article 18",
+      "obligation_title": "Classify ICT-related incidents and cyber threats",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Does each recorded ICT incident carry a classification consistent with Article 18?",
+      "cross_mapped_frameworks": [
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-19",
+      "framework_id": "dora",
+      "article_ref": "Article 19",
+      "obligation_title": "Report major ICT-related incidents to the competent authority",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there evidence that major ICT-related incidents were reported to the competent authority?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-28",
+      "framework_id": "dora",
+      "article_ref": "Article 28",
+      "obligation_title": "Manage ICT third-party risk, including critical or important functions",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is every ICT third-party provider that supports a critical or important function on a register with a risk assessment?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "iso-42001",
+        "nis2"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "DORA-ART-30",
+      "framework_id": "dora",
+      "article_ref": "Article 30",
+      "obligation_title": "Put the key contractual provisions in writing with ICT third-party providers",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Do contracts with ICT third-party providers include the Article 30 provisions, including audit, exit, and incident cooperation?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "hipaa",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    },
+    {
+      "control_id": "NIS2-ART-20",
+      "framework_id": "nis2",
+      "article_ref": "Article 20",
+      "obligation_title": "Make management bodies approve and oversee cybersecurity risk-management measures",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Did the management body approve the cybersecurity risk-management measures, and is that approval recorded?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-21-2-A",
+      "framework_id": "nis2",
+      "article_ref": "Article 21(2)(a)",
+      "obligation_title": "Adopt policies on risk analysis and information-system security",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Are risk-analysis and information-system security policies approved and in force?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act",
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-21-2-B",
+      "framework_id": "nis2",
+      "article_ref": "Article 21(2)(b)",
+      "obligation_title": "Handle incidents",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there an incident-handling procedure and a log of incidents that used it?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-21-2-D",
+      "framework_id": "nis2",
+      "article_ref": "Article 21(2)(d)",
+      "obligation_title": "Secure the supply chain, including the relationship with direct suppliers and service providers",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Does the supplier register cover direct suppliers and service providers that affect the security of network and information systems?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "iso-42001"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-21-2-E",
+      "framework_id": "nis2",
+      "article_ref": "Article 21(2)(e)",
+      "obligation_title": "Secure acquisition, development, and maintenance, including vulnerability handling",
+      "domain": "quality-management",
+      "required_evidence_artifact": "VSBOM",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a record of how software and systems are acquired, developed, and maintained, including vulnerability handling?",
+      "cross_mapped_frameworks": [
+        "dora"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-21-2-H",
+      "framework_id": "nis2",
+      "article_ref": "Article 21(2)(h)",
+      "obligation_title": "Set policies for cryptography and encryption",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Is the cryptography in use listed, and does a written policy say where encryption is required?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "gdpr",
+        "hipaa"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "NIS2-ART-23",
+      "framework_id": "nis2",
+      "article_ref": "Article 23",
+      "obligation_title": "Report significant incidents to the competent authority or CSIRT",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "For each significant incident, is there a record of the early warning, the incident notification, and the final report?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act",
+        "gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    },
+    {
+      "control_id": "GDPR-ART-5",
+      "framework_id": "gdpr",
+      "article_ref": "Article 5",
+      "obligation_title": "Process personal data lawfully, fairly, transparently, and only for stated purposes",
+      "domain": "data-governance",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "For personal data used by the AI system, are the purpose, the lawful condition, and the retention decision recorded?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-25",
+      "framework_id": "gdpr",
+      "article_ref": "Article 25",
+      "obligation_title": "Apply data protection by design and by default",
+      "domain": "privacy",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "What design choices limit the personal data processed, and where is that decision recorded?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-28",
+      "framework_id": "gdpr",
+      "article_ref": "Article 28",
+      "obligation_title": "Use a contract that binds a processor to documented instructions",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is each processor of personal data named on a register and bound by an Article 28 contract?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-30",
+      "framework_id": "gdpr",
+      "article_ref": "Article 30",
+      "obligation_title": "Keep a record of processing activities",
+      "domain": "data-governance",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Does the record of processing activities cover the AI-related processing, including purposes, categories of data, and recipients?",
+      "cross_mapped_frameworks": [
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-32",
+      "framework_id": "gdpr",
+      "article_ref": "Article 32",
+      "obligation_title": "Implement appropriate security of processing",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Which technical and organisational measures protect personal data, and is the cryptography recorded?",
+      "cross_mapped_frameworks": [
+        "hipaa",
+        "nis2",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-33",
+      "framework_id": "gdpr",
+      "article_ref": "Article 33",
+      "obligation_title": "Notify a personal-data breach to the supervisory authority without undue delay",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a breach log, and were breaches that meet Article 33 notified to the supervisory authority within 72 hours of awareness?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "nis2",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "GDPR-ART-35",
+      "framework_id": "gdpr",
+      "article_ref": "Article 35",
+      "obligation_title": "Carry out a data protection impact assessment where processing is likely to result in a high risk",
+      "domain": "privacy",
+      "required_evidence_artifact": "DPIA Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Was a DPIA completed before high-risk processing started, and does it record the necessity, the risks, and the measures?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "iso-42001",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "control_id": "UKGDPR-ART-5",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 5",
+      "obligation_title": "Apply the UK GDPR principles, including storage limitation",
+      "domain": "data-governance",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Are UK GDPR purposes, lawful conditions, and retention periods documented for personal data the AI system uses?",
+      "cross_mapped_frameworks": [
+        "gdpr"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/5"
+    },
+    {
+      "control_id": "UKGDPR-ART-6",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 6",
+      "obligation_title": "Identify a lawful basis before processing personal data",
+      "domain": "privacy",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Is the Article 6 lawful basis recorded for each AI-related processing activity that uses personal data?",
+      "cross_mapped_frameworks": [
+        "gdpr"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/6"
+    },
+    {
+      "control_id": "UKGDPR-ART-32",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 32",
+      "obligation_title": "Apply appropriate security to personal data under the UK GDPR",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Which security measures protect personal data under the UK GDPR, and is the cryptography recorded?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/32"
+    },
+    {
+      "control_id": "UKGDPR-ART-33",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 33",
+      "obligation_title": "Notify a personal-data breach to the ICO",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Were UK GDPR breaches that require notification sent to the ICO, and is the notification on the incident log?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/33"
+    },
+    {
+      "control_id": "UKGDPR-ART-35",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 35",
+      "obligation_title": "Complete a DPIA before processing that is likely to result in a high risk",
+      "domain": "privacy",
+      "required_evidence_artifact": "DPIA Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Was a UK GDPR DPIA completed before the high-risk processing, including where the ICO list or Article 35(3) makes it mandatory?",
+      "cross_mapped_frameworks": [
+        "eu-ai-act",
+        "gdpr"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/35"
+    },
+    {
+      "control_id": "UKGDPR-ART-44",
+      "framework_id": "uk-gdpr",
+      "article_ref": "Article 44",
+      "obligation_title": "Transfer personal data outside the UK only under the UK GDPR transfer rules",
+      "domain": "privacy",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "For each international transfer, is the UK transfer tool recorded, such as adequacy regulations, the IDTA, or the UK Addendum?",
+      "cross_mapped_frameworks": [
+        "gdpr"
+      ],
+      "canonical_url": "https://www.legislation.gov.uk/eur/2016/679/article/44"
+    },
+    {
+      "control_id": "HIPAA-164-308-A-1",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.308(a)(1)",
+      "obligation_title": "Run a security management process for electronic protected health information",
+      "domain": "risk-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a risk analysis and a risk-management record for electronic protected health information?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "nis2"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308"
+    },
+    {
+      "control_id": "HIPAA-164-308-A-6",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.308(a)(6)",
+      "obligation_title": "Identify and respond to security incidents",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is there a security-incident procedure and a log of incidents that affected electronic protected health information?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308"
+    },
+    {
+      "control_id": "HIPAA-164-308-B",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.308(b)",
+      "obligation_title": "Obtain satisfactory assurances from business associates",
+      "domain": "vendor-management",
+      "required_evidence_artifact": "Vendor / Third-Party Register",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Is each business associate on a register and covered by a business-associate contract?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "gdpr"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308"
+    },
+    {
+      "control_id": "HIPAA-164-312-A",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.312(a)",
+      "obligation_title": "Control access to electronic protected health information",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "Signed Evidence Receipt",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Which access controls limit electronic protected health information to authorised persons, and where is that evidence kept?",
+      "cross_mapped_frameworks": [
+        "nis2"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312"
+    },
+    {
+      "control_id": "HIPAA-164-312-B",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.312(b)",
+      "obligation_title": "Record and examine activity in systems that hold electronic protected health information",
+      "domain": "logging",
+      "required_evidence_artifact": "Signed Evidence Receipt",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Do systems that hold electronic protected health information record activity that can be examined later?",
+      "cross_mapped_frameworks": [
+        "dora",
+        "eu-ai-act"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312"
+    },
+    {
+      "control_id": "HIPAA-164-312-E",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.312(e)",
+      "obligation_title": "Protect electronic protected health information transmitted over a network",
+      "domain": "cybersecurity",
+      "required_evidence_artifact": "CBOM",
+      "open_schema_ref": "https://presencis.com/schemas/cbom.schema.json",
+      "audit_question": "Is transmission security, including encryption where the risk analysis requires it, recorded for electronic protected health information?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "nis2"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312"
+    },
+    {
+      "control_id": "HIPAA-164-316",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.316",
+      "obligation_title": "Keep security policies and procedures in written or electronic form",
+      "domain": "quality-management",
+      "required_evidence_artifact": "Risk Management Record",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Are the security policies and procedures documented, retained, and available for the period 164.316 requires?",
+      "cross_mapped_frameworks": [
+        "iso-42001"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.316"
+    },
+    {
+      "control_id": "HIPAA-164-404",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.404",
+      "obligation_title": "Notify affected individuals of a breach of unsecured protected health information",
+      "domain": "incident-response",
+      "required_evidence_artifact": "Incident Log",
+      "open_schema_ref": "https://presencis.com/schemas/vsbom.schema.json",
+      "audit_question": "Were individuals notified of breaches of unsecured protected health information, and is the notice recorded?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-D/section-164.404"
+    },
+    {
+      "control_id": "HIPAA-164-502",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.502",
+      "obligation_title": "Use and disclose protected health information only as the Privacy Rule permits",
+      "domain": "privacy",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Are permitted uses and disclosures of protected health information documented, including the minimum-necessary decision where it applies?",
+      "cross_mapped_frameworks": [
+        "gdpr",
+        "uk-gdpr"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.502"
+    },
+    {
+      "control_id": "HIPAA-164-530",
+      "framework_id": "hipaa",
+      "article_ref": "45 CFR 164.530",
+      "obligation_title": "Keep administrative safeguards for privacy, including a designated privacy official and complaint process",
+      "domain": "privacy",
+      "required_evidence_artifact": "Data Governance & Provenance Record",
+      "open_schema_ref": "https://presencis.com/schemas/ai-bom.schema.json",
+      "audit_question": "Is a privacy official designated, and are privacy policies, workforce training, and complaints documented?",
+      "cross_mapped_frameworks": [
+        "gdpr"
+      ],
+      "canonical_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.530"
+    }
+  ]
+}

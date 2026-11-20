@@ -1,0 +1,15 @@
+{
+  "name": "eu-ai-act-readiness-checklist",
+  "version": "1.0.0",
+  "description": "Open AI compliance auditor evidence matrix for seven public frameworks.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build-matrix.mjs",
+    "test": "node --test test/matrix.test.mjs"
+  }
+}
