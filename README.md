@@ -8,9 +8,11 @@ A cross-map is a related framework in this matrix. It is not a claim that the du
 
 `open_schema_ref` is the nearest public Presencis schema that can carry machine-readable evidence beside the named artifact:
 
-- AI-BOM, signed evidence, DPIA records, human-oversight procedures, and data-governance records use `https://presencis.com/schemas/ai-bom.schema.json`
-- CBOM rows use `https://presencis.com/schemas/cbom.schema.json`
-- VSBOM rows, risk-management records, incident logs, and vendor registers use `https://presencis.com/schemas/vsbom.schema.json`
+- AI-BOM, signed evidence, DPIA records, human-oversight procedures, and data-governance records use schema `$id` `https://presencis.com/schemas/ai-bom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/ai-bom.schema.json))
+- CBOM rows use schema `$id` `https://presencis.com/schemas/cbom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/cbom.schema.json))
+- VSBOM rows, risk-management records, incident logs, and vendor registers use schema `$id` `https://presencis.com/schemas/vsbom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/vsbom.schema.json))
+
+All three schemas are published in `@presencis/bom-schemas` and merged into [SchemaStore](https://github.com/SchemaStore/schemastore/pull/6699) for native IDE validation.
 
 The schema does not replace the legal record, and it does not check a signature.
 
@@ -36,3 +38,6 @@ The test reads the sibling public wave1 tree and refuses to pass if that tree, o
 - https://github.com/Presencis-com/regulatory-crosswalks
 - https://github.com/Presencis-com/regulatory-mcp
 - https://github.com/Presencis-com/bom-schemas
+- https://presencis.com/vsbom/
+- https://presencis.com/solutions/aegis/
+- https://huggingface.co/datasets/presencis/ai-compliance-evidence-matrix
