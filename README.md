@@ -1,43 +1,26 @@
-# EU AI Act readiness checklist
+# EU AI Act Readiness Checklist *(Archived Open Research)*
 
-Apache-2.0 Open AI Compliance Auditor Evidence Matrix.
+> **Archived Open-Research Release:** This repository is archived in read-only mode following [Presencis Ltd](https://presencis.com/)'s transition to an independent multi-house software foundry. The matrix and generated checklist remain available under **Apache-2.0** and are no longer actively maintained.
 
-Sixty rows cover seven public frameworks: the EU AI Act, ISO/IEC 42001, DORA, NIS2, GDPR, UK GDPR, and HIPAA. Each row names a control id, the framework id, the article or clause, the obligation, the domain, the auditor artifact, an open schema, an audit question, related frameworks, and the official text URL.
+Sixty machine-readable evidence rows across seven public frameworks: the EU AI Act, ISO/IEC 42001, DORA, NIS2, GDPR, UK GDPR, and HIPAA. Each row names a control id, framework id, article or clause, obligation, domain, auditor artifact, open JSON Schema reference, audit question, related frameworks, and official primary-text URL.
 
-A cross-map is a related framework in this matrix. It is not a claim that the duties are legally the same.
+A cross-map indicates a related framework in this matrix; it is not a claim of legal equivalence.
 
-`open_schema_ref` is the nearest public Presencis schema that can carry machine-readable evidence beside the named artifact:
+`open_schema_ref` binds rows to the public Presencis JSON Schema Draft 2020-12 definitions (also merged in [SchemaStore](https://github.com/SchemaStore/schemastore/pull/6699)):
 
-- AI-BOM, signed evidence, DPIA records, human-oversight procedures, and data-governance records use schema `$id` `https://presencis.com/schemas/ai-bom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/ai-bom.schema.json))
-- CBOM rows use schema `$id` `https://presencis.com/schemas/cbom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/cbom.schema.json))
-- VSBOM rows, risk-management records, incident logs, and vendor registers use schema `$id` `https://presencis.com/schemas/vsbom.schema.json` ([download Draft 2020-12 schema](https://github.com/Presencis-com/bom-schemas/blob/main/schemas/vsbom.schema.json))
-
-All three schemas are published in `@presencis/bom-schemas` and merged into [SchemaStore](https://github.com/SchemaStore/schemastore/pull/6699) for native IDE validation.
-
-The schema does not replace the legal record, and it does not check a signature.
-
-UK GDPR uses the corpus tag `uk-gdpr`. That tag is on public question pages. It is not a row in the wave1 crosswalk `frameworks.json` snapshot (95 frameworks). See `data/source-frameworks.json`.
+- AI-BOM: [`https://presencis.com/schemas/ai-bom.schema.json`](https://presencis.com/schemas/ai-bom.schema.json)
+- CBOM: [`https://presencis.com/schemas/cbom.schema.json`](https://presencis.com/schemas/cbom.schema.json)
+- VSBOM: [`https://presencis.com/schemas/vsbom.schema.json`](https://presencis.com/schemas/vsbom.schema.json)
 
 ## Files
 
 - `data/evidence-matrix.json`
 - `data/evidence-matrix.csv`
-- `CHECKLIST.md` is generated. Do not edit it by hand.
+- `CHECKLIST.md`
 
-```bash
-node scripts/build-matrix.mjs
-node --test test/matrix.test.mjs
-```
+## Active Presencis Open Standards
 
-The test reads the sibling public wave1 tree and refuses to pass if that tree, or the public IP audit, is missing.
-
-## Related public pages
-
-- https://presencis.com/regulations/
-- https://presencis.com/questions/
-- https://github.com/Presencis-com/regulatory-crosswalks
-- https://github.com/Presencis-com/regulatory-mcp
-- https://github.com/Presencis-com/bom-schemas
-- https://presencis.com/vsbom/
-- https://presencis.com/solutions/aegis/
-- https://huggingface.co/datasets/presencis/ai-compliance-evidence-matrix
+- [AI-BOM / CBOM / VSBOM Schemas (`@presencis/bom-schemas`)](https://github.com/Presencis-com/bom-schemas)
+- [Offline Post-Quantum Signature & Receipt Verifier (`@presencis/halo-verify`)](https://github.com/Presencis-com/halo-verify)
+- [Global Health Data Access Atlas](https://github.com/Presencis-com/health-data-access-atlas)
+- [Presencis Ltd — Foundry](https://presencis.com/) · [Good Actor Charter](https://presencis.com/charter/)
